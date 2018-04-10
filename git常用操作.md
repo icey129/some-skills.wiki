@@ -1,4 +1,4 @@
-#### 其别名 <br>
+#### 别名 <br>
 >  git config --global alias.co checkout <br>
 #### 把add到stage状态的文件撤回
 > $ git config --global alias.unstage 'reset HEAD --' <br>
