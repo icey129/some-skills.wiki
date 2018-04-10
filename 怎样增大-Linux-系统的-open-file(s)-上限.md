@@ -65,5 +65,7 @@ user@ubuntu:~$ ulimit -n
 fs.file-nr = 1760       0       11000000
 
 参考网页：
+
 https://gist.github.com/luckydev/b2a6ebe793aeacf50ff15331fb3b519d#file-gistfile1-txt
+
 http://www.chengweiyang.cn/2015/11/14/how-to-enlarge-linux-open-files-upper-cell/
