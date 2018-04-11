@@ -1,3 +1,4 @@
+工作区，暂存区，
 #### 别名 <br>
 >  git config --global alias.co checkout <br>
 #### 把add到stage状态的文件撤回
