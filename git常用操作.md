@@ -1,13 +1,30 @@
-工作区，暂存区，
+工作区，暂存区， 版本库 <br>
 #### 别名 <br>
 >  git config --global alias.co checkout <br>
-#### 把add到stage状态的文件撤回
+#### 把add到stage状态的文件撤回，用HEAD时，表示最新的版本。不丢弃工作区
 > $ git reset HEAD -- <br>
 #### 撤销上一次commit
 > git reset HEAD～1
 #### 编辑commit历史
 比如合并某几个commit，撤销某个commit，或者编辑一个commit log
 > git rebase -i HEAD~[n]  //如果要编辑前面3个commit，则n=3
+#### 丢弃工作区的修改
+> git checkout -- \<file\>
+git checkout其实是用版本库里的版本替换工作区的版本，无论工作区是修改还是删除，都可以“一键还原”。<br>
+有两种情况： <br>
+　　一种是readme.txt自修改后还没有被放到暂存区，撤销修改就回到和版本库一模一样的状态； <br>
+　　一种是readme.txt已经添加到暂存区后，又作了修改，撤销修改就回到添加到暂存区后的状态。<br>
+#### 删除文件
+> git rm test.txt <br>
+> git commit -m "remove test.txt" <br>
+#### 查看日志
+> git log <br>
+> git log --pretty=oneline <br>
+#### 查看commit id
+> git reflog <br>
+#### 提交
+> git push --set-upstream origin new_branch <br>
+
 #### 暂存
 暂存当前状态<br>
 > git stash <br>
