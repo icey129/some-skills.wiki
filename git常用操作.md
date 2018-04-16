@@ -14,8 +14,10 @@
 > git checkout -b 本地分支名x origin/远程分支名x <br>
 > git fetch origin 远程分支名x:本地分支名x <br>
 #### 将分支push到远程分支
-> git push origin dev
-> git push origin <local_branch_name>:<remote_branch_name>
+> git push origin dev <br>
+> git push origin <local_branch_name>:<remote_branch_name> <br>
+#### 删除远程分支
+> git push origin :develop
 
 ### 工作区，暂存区， 版本库 <br>
 #### 别名 <br>
