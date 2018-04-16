@@ -1,3 +1,20 @@
+#### 创建分支
+> git branch dev
+#### 切换分支
+> git checkout dev
+#### 创建并切换分支
+> git checkout -b dev
+#### 查看分支
+> git branch
+#### 删除分支(不能在dev分支)
+> git branch -d dev
+#### 合并分支dev到当前分支
+> git merge dev
+#### 拉取远程分支（不能在本地分支x）
+> git checkout -b 本地分支名x origin/远程分支名x <br>
+> git fetch origin 远程分支名x:本地分支名x <br>
+#### 
+
 工作区，暂存区， 版本库 <br>
 #### 别名 <br>
 >  git config --global alias.co checkout <br>
