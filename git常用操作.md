@@ -24,7 +24,7 @@
 > git branch --unset-upstream master
 #### 删除远程分支
 > git branch -r -d origin/branch-name  <br>
-> git push origin :develop
+> git push origin :branch-name
 
 ### 工作区，暂存区， 版本库 <br>
 #### 别名 <br>
