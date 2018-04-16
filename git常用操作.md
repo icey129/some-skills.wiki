@@ -5,7 +5,8 @@
 #### 创建并切换分支
 > git checkout -b dev
 #### 查看分支
-> git branch
+> git branch <br>
+> git branch -r(查看远程分支)
 #### 删除分支(不能在dev分支)
 > git branch -d dev
 #### 合并分支dev到当前分支
@@ -13,10 +14,16 @@
 #### 拉取远程分支（不能在本地分支x）
 > git checkout -b 本地分支名x origin/远程分支名x <br>
 > git fetch origin 远程分支名x:本地分支名x <br>
+> git pull origin dev <br>
 #### 将分支push到远程分支
 > git push origin dev <br>
 > git push origin <local_branch_name>:<remote_branch_name> <br>
+#### 设置git push,pull默认的提交获取分支
+> git branch --set-upstream-to=origin/dev 
+#### 取消对master的跟踪
+> git branch --unset-upstream master
 #### 删除远程分支
+> git branch -r -d origin/branch-name  <br>
 > git push origin :develop
 
 ### 工作区，暂存区， 版本库 <br>
