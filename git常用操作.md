@@ -13,9 +13,11 @@
 #### 拉取远程分支（不能在本地分支x）
 > git checkout -b 本地分支名x origin/远程分支名x <br>
 > git fetch origin 远程分支名x:本地分支名x <br>
-#### 
+#### 将分支push到远程分支
+> git push origin dev
+> git push origin <local_branch_name>:<remote_branch_name>
 
-工作区，暂存区， 版本库 <br>
+### 工作区，暂存区， 版本库 <br>
 #### 别名 <br>
 >  git config --global alias.co checkout <br>
 #### 把add到stage状态的文件撤回，用HEAD时，表示最新的版本。不丢弃工作区
