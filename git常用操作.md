@@ -38,6 +38,8 @@
 > git rebase -i HEAD~[n]  //如果要编辑前面3个commit，则n=3
 #### 丢弃工作区的修改
 > git checkout -- \<file\> <br>
+The special "option" -- means "treat every argument after this point as a file name, no matter what it looks like." <br>
+git checkout -- master  # discard uncommitted changes to the _file_ "master"
 git checkout其实是用版本库里的版本替换工作区的版本，无论工作区是修改还是删除，都可以“一键还原”。<br>
 有两种情况： <br>
 　　一种是readme.txt自修改后还没有被放到暂存区，撤销修改就回到和版本库一模一样的状态； <br>
