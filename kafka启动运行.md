@@ -30,6 +30,6 @@ kafka操作流程：
 	bin/kafka-console-consumer.sh --zookeeper localhost:2181 --from-beginning --topic multi-replica
 	查看consumer group 
 	bin/kafka-consumer-groups.sh --bootstrap-server 127.0.0.1:9092 --list --new-consumer
-	bin/kafka-consumer-groups.sh --bootstrap-server 127.0.0.1:9092 --new-consumer --group cluster.com.xiaomi.miot.kafka.go.service.testConsumer --describe
+	bin/kafka-consumer-groups.sh --bootstrap-server 127.0.0.1:9092 --new-consumer --group cluster.testConsumer --describe
 	https://www.jianshu.com/p/6233d5341dfe
 	https://www.cnblogs.com/AcAc-t/p/kafka_topic_consumer_group_command.html
